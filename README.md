@@ -91,7 +91,13 @@ Optional `.env` for custom RPC:
 BASE_RPC_URL=https://mainnet.base.org
 ```
 
-Used when decoding Base (chain 8453) transactions.
+Used when decoding Base (chain 8453) transactions. Signing variables are not read from this file. See [Environment files](docs/ENV.md).
+
+## Documentation
+
+- [Environment files](docs/ENV.md) — which command reads `.env`, `electron-builder.env`, and `build-env.sh`
+- [Sharing a DMG](docs/SHARING-DMG.md) — quarantine workaround for an unsigned download
+- [Mac signing and notarization](docs/NOTARIZE-MAC.md) — Developer ID, env vars, and `pnpm run dist`
 
 ## License
 
