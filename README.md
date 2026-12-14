@@ -93,6 +93,12 @@ BASE_RPC_URL=https://mainnet.base.org
 
 Used when decoding Base (chain 8453) transactions.
 
+## Documentation
+
+- [Receipt and transaction fields](docs/RECEIPT.md) — `success` follows calldata; receipt status, logs, and `tx.value` are not part of the result
+- [Sharing a DMG](docs/SHARING-DMG.md) — quarantine workaround for an unsigned download
+- [Mac signing and notarization](docs/NOTARIZE-MAC.md) — Developer ID, env vars, and `pnpm run dist`
+
 ## License
 
 MIT © [Paul Stinchcombe](https://www.paulstinchcombe.com)
